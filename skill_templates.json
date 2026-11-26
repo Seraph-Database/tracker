@@ -726,7 +726,7 @@
         },
         "HighBoost": {
             "Name": "{duration} {targetType} High Boost",
-            "Desc": "{spanAlert}Increases SP consumption by 2{endSpan}\nIncreases Skill ATK by {powerPercentRange} {statScaling}\nBoosts Attack Up buff effects by 20%\nBoosts debuff effects by 20%\nBoosts recovery effects by 50%"
+            "Desc": "Increases Skill ATK by {powerPercentRange} {statScaling}\nBoosts Attack Up buff effects by 20%\nBoosts debuff effects by 20%\nBoosts recovery effects by 50%"
         },
         "Makeup": {
             "Name": "{duration} {targetType} Makeup",
@@ -1726,7 +1726,7 @@
         },
         "HighBoost": {
             "Name": "{duration} {targetType} ハイブースト",
-            "Desc": "{spanAlert}スキルの消費SPが2増加{endSpan}\nスキル攻撃時の与ダメージが{powerPercentRange}増加 {statScaling}\n攻撃力アップスキルの効果が20%増加\nデバフスキルの効果が20%増加\n回復スキルの効果が50%増加"
+            "Desc": "スキル攻撃時の与ダメージが{powerPercentRange}増加 {statScaling}\n攻撃力アップスキルの効果が20%増加\nデバフスキルの効果が20%増加\n回復スキルの効果が50%増加"
         },
         "Makeup": {
             "Name": "{duration} {targetType} メイクアップ",
@@ -2727,7 +2727,7 @@
         },
         "HighBoost": {
             "Name": "{duration}{targetType}高阶增强",
-            "Desc": "{spanAlert}技能消耗SP+2{endSpan}\n技能攻击上升{powerPercentRange} {statScaling}\n攻击上升类增益技能的强度上升20%\n减益技能的强度上升20%"
+            "Desc": "技能攻击上升{powerPercentRange} {statScaling}\n攻击上升类增益技能的强度上升20%\n减益技能的强度上升20%"
         },
         "Makeup": {
             "Name": "{duration}{targetType}彩妆",
@@ -3733,7 +3733,7 @@
         },
         "HighBoost": {
             "Name": "{duration} {targetType} 高階增強",
-            "Desc": "{spanAlert}技能的消耗SP增加2{endSpan}\n技能攻擊時賦予的傷害值增加{powerPercentRange} {statScaling}\n攻擊力上升技能效果增加20%\n減益型技能效果增加20%\n回復技能效果增加50%"
+            "Desc": "技能攻擊時賦予的傷害值增加{powerPercentRange} {statScaling}\n攻擊力上升技能效果增加20%\n減益型技能效果增加20%\n回復技能效果增加50%"
         },
         "Makeup": {
             "Name": "{duration} {targetType} 彩妝",
@@ -4734,7 +4734,7 @@
         },
         "HighBoost": {
             "Name": "{duration} {targetType} 하이 부스트",
-            "Desc": "{spanAlert}소비 SP 2 증가{endSpan}\n스킬 공격력 {powerPercentRange} 증가{statScaling}\n공격력 증가 스킬의 효과 20% 증가\n디버프 스킬의 효과 20% 증가\n회복 스킬의 효과 50% 증가"
+            "Desc": "스킬 공격력 {powerPercentRange} 증가{statScaling}\n공격력 증가 스킬의 효과 20% 증가\n디버프 스킬의 효과 20% 증가\n회복 스킬의 효과 50% 증가"
         },
         "Makeup": {
             "Name": "{duration} {targetType} 메이크업",
