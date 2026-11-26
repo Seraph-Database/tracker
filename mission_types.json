@@ -163,7 +163,10 @@
         "LatentLevel": "Raise any character's Latent Level to {count}",
         "LatentPanelAcquireCount": "Unlock any style's Latent Area panels up to {count}",
         "WaveBattleHighScore": "Score {count} or higher in Wave Battle",
-        "CharacterMissionAccumulateReceivedCount": "Clear {count} mission{s}"
+        "CharacterMissionAccumulateReceivedCount": "Clear {count} mission{s}",
+        "SpecifiedTeamDimensionCentralClearDifficulty": "Clear the Astrarium's central battle on difficulty {target2} with an all-{target} team",
+        "SpecifiedTeamScoreAttackHighScore": "Score {count} or higher in Score Attack with an all-{target} team",
+        "SpecifiedTeamTotalTitleBadgeRank": "Raise {target}'s total Title Rank to {count}"
     },
     "ja_JP": {
         "ClearAllDailyMission": "全てのデイリーミッションをクリアする",
@@ -571,6 +574,18 @@
         "CharacterMissionAccumulateReceivedCount": {
             "_placeholder": true,
             "desc": "ミッションを6個クリアする"
+        },
+        "SpecifiedTeamDimensionCentralClearDifficulty": {
+            "_placeholder": true,
+            "desc": "第31C部隊のみの編成で、恒星掃戦線 恒星戦の難易度Aをクリア"
+        },
+        "SpecifiedTeamScoreAttackHighScore": {
+            "_placeholder": true,
+            "desc": "第31C部隊のみの編成で、スコアアタックのハイスコア400,000を達成"
+        },
+        "SpecifiedTeamTotalTitleBadgeRank": {
+            "_placeholder": true,
+            "desc": "第31C部隊の称号ランク合計40達成"
         }
     },
     "zh_CN": {
@@ -1065,6 +1080,18 @@
         "CharacterMissionAccumulateReceivedCount": {
             "_placeholder": true,
             "desc": "通關6個任務"
+        },
+        "SpecifiedTeamDimensionCentralClearDifficulty": {
+            "_placeholder": true,
+            "desc": "以只有第31C部隊的編組，通關恆星掃蕩戰線恆星戰難度A"
+        },
+        "SpecifiedTeamScoreAttackHighScore": {
+            "_placeholder": true,
+            "desc": "以只有第31C部隊的編組，在積分挑戰達成最高積分400,000"
+        },
+        "SpecifiedTeamTotalTitleBadgeRank": {
+            "_placeholder": true,
+            "desc": "第31C部隊的稱號Rank合計達到40"
         }
     },
     "ko_KR": {
@@ -1525,6 +1552,18 @@
         "CharacterMissionAccumulateReceivedCount": {
             "_placeholder": true,
             "desc": "미션 6개 클리어"
+        },
+        "SpecifiedTeamDimensionCentralClearDifficulty": {
+            "_placeholder": true,
+            "desc": "제31C부대로만 편성하여 항성 소탕 전선 항성전의 난이도 A 클리어"
+        },
+        "SpecifiedTeamScoreAttackHighScore": {
+            "_placeholder": true,
+            "desc": "제31C부대로만 편성하여 스코어 어택 하이 스코어 400,000 달성"
+        },
+        "SpecifiedTeamTotalTitleBadgeRank": {
+            "_placeholder": true,
+            "desc": "제31C부대의 칭호 랭크 합계 40 달성"
         }
     }
 }
