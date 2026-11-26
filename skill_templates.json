@@ -997,6 +997,35 @@
             "Name": "{duration} {targetType} Good Omen Up",
             "Desc": "Raises Good Omen's all-stats gain to 8 per token",
             "Tag": "Good Omen Up"
+        },
+        "SkillDescription.ElementGauge": {
+            "Name": "Transcendence Gauge ({elementType})",
+            "Desc": "When the Transcendence Gauge ({elementType}) reaches 100%, {elementType2} Memorias enter the [Transcendence State].\nThe Transcendence Gauge ({elementType}) increases by {elementGaugeUpValueSkillPercent}% after every action taken by a {elementType2} Memoria.\nOnce per sortie, the Transcendence Gauge is filled by {elementGaugeUpValueOnBattleStartPercent}% at the start of battle for every {elementType2} Memoria.",
+            "Sub": "* No gauge will be gained if the character is unable to act or attack herself due to confusion."
+        },
+        "SkillDescription.ElementGaugeFullPlayer": {
+            "Name": "Transcendence State",
+            "Desc": "When the Transcendence Gauge reaches 100%, the following effects are activated:\n- Overdrive Gauge +100% (once per sortie)\n- ATK DMG increased by {elementGaugeMaxAttackUpPercent}%, including Normal Attacks ({elementType2} Memorias only)\n- Increases Devastation Rate inflicted by {elementGaugeMaxDamageRateUpPercent}% ({elementType2} Memorias only)\n- Skill ATK increasing effects increased by {elementGaugeMaxBuffUpPercent}% ({elementType2} Memorias only)\n- Debuff effectiveness increased by {elementGaugeMaxDebuffUpPercent}% ({elementType2} Memorias only)\n- {elementType2} attacks activate Burst State ({elementType2} Memorias only)."
+        },
+        "SkillDescription.ElementGaugeFullSkill": {
+            "Name": "Burst State",
+            "Desc": "Attacks in Burst State activate the following effects:\n- [Burst Effect] Devastation Cap Lifted (Max of {DefineValue.ELEMENT_GAUGE_FULL_DAMAGE_RATE_LIMIT_UP}%)\n- [Burst Effect] Crit DMG Boost [Independent Effect] ({elementGaugeFullCriticalDamageUpPercent}%)\n- [Burst Effect] Guaranteed Critical.",
+            "Sub": "* When a critical strike occurs, the enemy's stats are reduced by {criticalRefParamDown}, and damage is increased by {criticalAttackUpRatePercent}%.\n* The Devastation Rate cap increase from this effect does not stack with similar effects.\n* In the case that a similar effect has a higher Devastation Rate cap increase than this effect, that higher effect will take precedence.\n* In the case of independent buffs, they will not stack with similar buffs applied through active skills.\n* If another similar buff applied through active skills has a greater effect value than the critical damage increase applied through this effect, then the greater effect will take precedence."
+        },
+        "SkillDescription.SynchroGauge": {
+            "Name": "Squad Synchro ({synchroTeamName})",
+            "Desc": "Squad {synchroTeamName} members' SP usage is permanently reduced by 1, and they enter High Boost (permanent)\nIn addition, all attributes increase based on the Synchro Rate\nThe Synchro Rate rises from 0% to a max of {synchroGaugeMaxRatePercent}% and changes under the following conditions:\n- Increases by 50% after a Squad {synchroTeamName} member takes an action\n- Increases by an additional 9% when a Squad {synchroTeamName} member uses a Normal Attack\n- Increases further based on hit count when a Squad {synchroTeamName} member uses an attack skill (+3% per hit)\n- Decreases by a percentage of the current Synchro Rate whenever any ally, members of other squads included, takes damage from an enemy attack",
+            "Sub": "* When SP usage reductions of the same kind apply, the one with the greater effect takes precedence\n* All attributes increase by up to 50\n* Stacks with other effects that increase all attributes\n* The Synchro Rate does not increase in the following cases:\n- When unable to act\n- When attacking oneself due to confusion\n* Hits do not increase the Synchro Rate in the following cases:\n- RESIST / MISS / GUARD / ABSORB\n- Damage from status effects\n- Fixed damage\n- Percentage damage\n* The Synchro Rate decreases each time damage is taken\n* An attack that damages several allies decreases the Synchro Rate only once\n* In consecutive battle content, the Synchro Rate carries over to the next battle"
+        },
+        "SkillDescription.SynchroGaugeMax": {
+            "Name": "Synchro MAX",
+            "Desc": "When the Synchro Rate reaches {synchroGaugeMaxRatePercent}%, the following effects are activated:\n- Overdrive Gauge +{synchroGaugeFullOverDrivePointUpPercent}% (once per sortie)\n- Squad {synchroTeamName} members' attacks activate Burst State\nFrom the turn after the Synchro Rate reaches {synchroGaugeMaxRatePercent}% (extra turns excluded),\nSquad {synchroTeamName} members can act from the backline while the Synchro Rate is {synchroGaugeMaxRatePercent}%",
+            "Sub": "* Skill targets do not change when acting from the backline\n* When the Synchro Rate falls below 1000%, Burst State ends and backline actions are no longer possible\n* While Squad {synchroTeamName} members can act from the backline, no character triggers follow-up attacks\n* A frontline character who cannot act from the backline, moved to the backline during an extra turn, cannot choose an action, and the extra turn and the status effects' remaining turns are used up"
+        },
+        "SkillDescription.HighBoost": {
+            "Name": "High Boost",
+            "Desc": "Increases skill damage dealt by {powerPercent}%, the effectiveness of attack-buffing skills by {highBoostGiveAttackBuffUpRatePercent}%, debuffing skills by {highBoostGiveDebuffUpRatePercent}%, and healing skills by {highBoostGiveHealUpRatePercent}%.",
+            "Sub": "* The High Boost status does not stack."
         }
     },
     "ja_JP": {
