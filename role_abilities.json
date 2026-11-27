@@ -43,7 +43,7 @@
             "_generated": true
         },
         "RoleAbility.MTsukishiro08.1": {
-            "Icon": "",
+            "Icon": "ChangeReinforced3Normal",
             "Name": "神威状態",
             "Desc": "神威状態中 以下の効果が常時発生する\n・攻撃スキルしか使用できなくなる\n・通常攻撃が攻撃スキル【裂斬】に変化し、2回連続発動になる\n・攻撃スキルの消費SPが0になる\n・全ての攻撃スキルに [対HP+20%] の効果が加算される\n・連撃数アップ(大ダメージ/3回)[単独発動]：スキル攻撃時に25%の追加ダメージが3Hit発生\n・自身に付与されているアクティブスキル由来の特定バフの残り回数とターンを消費しなくなる(通常行動由来のバフを除く)",
             "Sub": "※対HP+20%の効果は固定ダメージ、割合ダメージに対しては発動しない\n※この効果による連撃数アップよりもアクティブスキル由来の他の同種バフの方が効果値が高い場合は、そちらが優先される\n※神威状態は解除不可\n※消費SPが0になる効果はSP全消費スキルには適用されない\n※神威状態中、再度神威状態になることはできない\n※連戦系コンテンツでは次のバトルへ神威状態を引継ぐ\n※他の通常攻撃を上書きする効果と同時に存在する場合、こちらの効果が優先される\n※残り回数とターンを消費しなくなるバフは以下\n　スキル攻撃力アップ、連撃数アップ、CRT率アップ、CRTダメージアップ、心眼",
@@ -88,12 +88,10 @@
             "Sub": "※Uses do not stack across multiple styles with All-Out Attack\n※Remaining uses are lost on use, or when the enemy's Down turn ends\n※Not affected by buffs on allies"
         },
         "RoleAbility.MTsukishiro08.1": {
-            "Icon": "",
-            "Name": "神威状態",
-            "Desc": "神威状態中 以下の効果が常時発生する\n・攻撃スキルしか使用できなくなる\n・通常攻撃が攻撃スキル【裂斬】に変化し、2回連続発動になる\n・攻撃スキルの消費SPが0になる\n・全ての攻撃スキルに [対HP+20%] の効果が加算される\n・連撃数アップ(大ダメージ/3回)[単独発動]：スキル攻撃時に25%の追加ダメージが3Hit発生\n・自身に付与されているアクティブスキル由来の特定バフの残り回数とターンを消費しなくなる(通常行動由来のバフを除く)",
-            "Sub": "※対HP+20%の効果は固定ダメージ、割合ダメージに対しては発動しない\n※この効果による連撃数アップよりもアクティブスキル由来の他の同種バフの方が効果値が高い場合は、そちらが優先される\n※神威状態は解除不可\n※消費SPが0になる効果はSP全消費スキルには適用されない\n※神威状態中、再度神威状態になることはできない\n※連戦系コンテンツでは次のバトルへ神威状態を引継ぐ\n※他の通常攻撃を上書きする効果と同時に存在する場合、こちらの効果が優先される\n※残り回数とターンを消費しなくなるバフは以下\n　スキル攻撃力アップ、連撃数アップ、CRT率アップ、CRTダメージアップ、心眼",
-            "_generated": true,
-            "_fallback": "ja_JP"
+            "Icon": "ChangeReinforced3Normal",
+            "Name": "Divine Might",
+            "Desc": "While active (until the battle ends):\n- Only attack skills can be used\n- Normal attack becomes the attack skill 【裂斬】, used twice in a row\n- Attack skills cost 0 SP\n- All attack skills gain [+{reinforcedModeMTsukishiroVsHpRatePercent}% HP Eff]\n- Independent Funnel effect: skill attacks land 3 extra hits at 25%\n- ATK Up, Funnel, Crit. Rate Up, Crit. DMG Up and Mind Eye from own active skills stop using up their uses and turns",
+            "Sub": "※ HP Eff does not apply to fixed or percentage damage\n※ Stronger Funnel effects from active skills take precedence\n※ SP cost 0 does not apply to skills that consume all SP\n※ Carries over to the next battle in consecutive battles"
         }
     },
     "zh_CN": {
@@ -142,7 +140,7 @@
             "_generated": true
         },
         "RoleAbility.MTsukishiro08.1": {
-            "Icon": "",
+            "Icon": "ChangeReinforced3Normal",
             "Name": "神威狀態",
             "Desc": "處於神威狀態時，維持產生以下效果的狀態\n・僅可使用攻擊技能\n・普通攻擊變化為攻擊技能【裂斬】，可連續發動2次\n・攻擊技能的消耗SP變為0\n・所有攻擊技能加算[對HP+20%]效果\n・連擊數上升（傷害值大/3次）[單獨發動]：技能攻擊時會發生3Hit的25%追加傷害值\n・自己身上源於主動技能的特定增益，將不再消耗剩餘次數和回合（源於普通行動的增益除外）",
             "Sub": "※對HP+20%的效果不適用於固定傷害值、比例傷害值\n※若源於主動技能的其他同種效果的效果值高於此效果的連擊數上升，將會優先發動效果更強的一方\n※神威狀態無法解除\n※消耗SP變為0的效果不會套用於SP全部消耗技能\n※處於神威狀態時，無法再次進入神威狀態\n※在連續性戰鬥的遊戲內容中，神威狀態會被繼承至下次戰鬥\n※若同時存在其他覆蓋普通攻擊的效果，將優先適用此效果\n※以下增益將不再消耗剩餘次數和回合\n　技能攻擊力上升、連擊數上升、暴擊率上升、暴擊傷害值上升、心眼",
@@ -194,7 +192,7 @@
             "_generated": true
         },
         "RoleAbility.MTsukishiro08.1": {
-            "Icon": "",
+            "Icon": "ChangeReinforced3Normal",
             "Name": "神威狀態",
             "Desc": "處於神威狀態時，維持產生以下效果的狀態\n・僅可使用攻擊技能\n・普通攻擊變化為攻擊技能【裂斬】，可連續發動2次\n・攻擊技能的消耗SP變為0\n・所有攻擊技能加算[對HP+20%]效果\n・連擊數上升（傷害值大/3次）[單獨發動]：技能攻擊時會發生3Hit的25%追加傷害值\n・自己身上源於主動技能的特定增益，將不再消耗剩餘次數和回合（源於普通行動的增益除外）",
             "Sub": "※對HP+20%的效果不適用於固定傷害值、比例傷害值\n※若源於主動技能的其他同種效果的效果值高於此效果的連擊數上升，將會優先發動效果更強的一方\n※神威狀態無法解除\n※消耗SP變為0的效果不會套用於SP全部消耗技能\n※處於神威狀態時，無法再次進入神威狀態\n※在連續性戰鬥的遊戲內容中，神威狀態會被繼承至下次戰鬥\n※若同時存在其他覆蓋普通攻擊的效果，將優先適用此效果\n※以下增益將不再消耗剩餘次數和回合\n　技能攻擊力上升、連擊數上升、暴擊率上升、暴擊傷害值上升、心眼",
@@ -245,7 +243,7 @@
             "_generated": true
         },
         "RoleAbility.MTsukishiro08.1": {
-            "Icon": "",
+            "Icon": "ChangeReinforced3Normal",
             "Name": "신위 상태",
             "Desc": "신위 상태 중에 아래의 효과가 항상 발생\n・공격 스킬만 사용 가능\n・일반 공격이 공격 스킬 [열참]으로 변화하고 2회 연속 발동\n・공격 스킬의 소비 SP 0\n・모든 공격 스킬에 [HP 공격 시 +20%]의 효과 가산\n・연격 수 증가(대/3회, 단독 발동): 스킬 공격 시 25%의 추가 대미지가 3Hit 발생\n・자신에게 부여된 액티브 스킬에서 유래한 특정 버프의 남은 횟수 및 턴을 소비하지 않음(일반 행동에서 유래한 버프 제외)",
             "Sub": "※HP 공격 시 +20%의 효과는 고정 대미지, 비율 대미지에는 발동하지 않음\n※이 효과에 의한 연격 수 증가보다 액티브 스킬에서 유래한 다른 동종 버프의 효과치가 더 높을 경우 높은 쪽이 우선됨\n※신위 상태는 해제 불가\n※소비 SP가 0이 되는 효과는 SP 모두 소비 스킬에는 적용되지 않음\n※신위 상태 중에는 다시 신위 상태가 될 수 없음\n※연전 계열 콘텐츠에서는 신위 상태가 다음 배틀로 이어짐\n※다른 일반 공격을 우선 적용하는 효과와 동시에 존재할 경우 이 효과가 우선됨\n※아래 버프는 남은 횟수 및 턴을 소비하지 않음\n스킬 공격력 증가, 연격 수 증가, 크리율 증가, 크리 대미지 증가, 심안",
