@@ -166,7 +166,10 @@
         "CharacterMissionAccumulateReceivedCount": "Clear {count} mission{s}",
         "SpecifiedTeamDimensionCentralClearDifficulty": "Clear the Astrarium's central battle on difficulty {target2} with an all-{target} team",
         "SpecifiedTeamScoreAttackHighScore": "Score {count} or higher in Score Attack with an all-{target} team",
-        "SpecifiedTeamTotalTitleBadgeRank": "Raise {target}'s total Title Rank to {count}"
+        "SpecifiedTeamTotalTitleBadgeRank": "Raise {target}'s total Title Rank to {count}",
+        "EndlessExpeditionRewardLotteryCount": "Use the Bounty Point Draw {count} time{s}",
+        "LatentLevelUpCount": "Raise any character's Latent Level {count} time{s}",
+        "LatentPanelAcquireAddCount": "Unlock any style's Latent Area panels {count} time{s}"
     },
     "ja_JP": {
         "ClearAllDailyMission": "全てのデイリーミッションをクリアする",
@@ -586,6 +589,18 @@
         "SpecifiedTeamTotalTitleBadgeRank": {
             "_placeholder": true,
             "desc": "第31C部隊の称号ランク合計40達成"
+        },
+        "EndlessExpeditionRewardLotteryCount": {
+            "_placeholder": true,
+            "desc": "【夢幻の螺旋応援/週替わり】討伐点ガチャを10回引く"
+        },
+        "LatentLevelUpCount": {
+            "_placeholder": true,
+            "desc": "【夢幻の螺旋応援】いずれかのキャラクターの潜在力Lv.を1回上げる"
+        },
+        "LatentPanelAcquireAddCount": {
+            "_placeholder": true,
+            "desc": "【夢幻の螺旋応援】いずれかのスタイルの潜在領域パネルを3回解放する"
         }
     },
     "zh_CN": {
@@ -1092,6 +1107,18 @@
         "SpecifiedTeamTotalTitleBadgeRank": {
             "_placeholder": true,
             "desc": "第31C部隊的稱號Rank合計達到40"
+        },
+        "EndlessExpeditionRewardLotteryCount": {
+            "_placeholder": true,
+            "desc": "【夢幻螺旋應援/每週輪替】進行10次討伐點數轉蛋"
+        },
+        "LatentLevelUpCount": {
+            "_placeholder": true,
+            "desc": "【夢幻螺旋應援】提升1次任一角色的潛在力Lv."
+        },
+        "LatentPanelAcquireAddCount": {
+            "_placeholder": true,
+            "desc": "【夢幻螺旋應援】解鎖3次任一戰術型態的潛在領域格子"
         }
     },
     "ko_KR": {
@@ -1564,6 +1591,18 @@
         "SpecifiedTeamTotalTitleBadgeRank": {
             "_placeholder": true,
             "desc": "제31C부대의 칭호 랭크 합계 40 달성"
+        },
+        "EndlessExpeditionRewardLotteryCount": {
+            "_placeholder": true,
+            "desc": "[몽환의 나선 응원/주간] 토벌 점수 뽑기 10회 이용"
+        },
+        "LatentLevelUpCount": {
+            "_placeholder": true,
+            "desc": "[몽환의 나선 응원] 임의 캐릭터의 잠재력 레벨 1회 올리기"
+        },
+        "LatentPanelAcquireAddCount": {
+            "_placeholder": true,
+            "desc": "[몽환의 나선 응원] 임의 스타일의 잠재 영역 패널 3회 개방"
         }
     }
 }

@@ -1026,6 +1026,16 @@
             "Name": "High Boost",
             "Desc": "Increases skill damage dealt by {powerPercent}%, the effectiveness of attack-buffing skills by {highBoostGiveAttackBuffUpRatePercent}%, debuffing skills by {highBoostGiveDebuffUpRatePercent}%, and healing skills by {highBoostGiveHealUpRatePercent}%.",
             "Sub": "* The High Boost status does not stack."
+        },
+        "HymnBlessing": {
+            "Name": "{duration} {targetType} Hymn Blessing",
+            "Desc": "Increases skill damage dealt by {powerPercentRange} and critical damage by 100%\nAt turn start, removes {DefineValue.SPECIAL_STATUS_HYMN_BLESSING_REMOVE_DEBUFF_COUNT} debuff (oldest first) and recovers 20% of max DP",
+            "Tag": "Hymn Blessing"
+        },
+        "SantaDress": {
+            "Name": "{duration} {targetType} Santa Dress",
+            "Desc": "Reduces Overdrive gauge consumption by 10%\nOn Overdrive, frontline SP +{DefineValue.SPECIAL_STATUS_SANTA_DRESS_OVER_DRIVE_HEAL_SP} (up to 99)\nAll allies recover DP by 10% of damage dealt by this character\n{spanInfo}※ Effect is lost on DP Break{endSpan}\n{spanInfo}※ OD cost reduction effects do not stack. Highest takes priority.{endSpan}",
+            "Tag": "Santa Dress"
         }
     },
     "ja_JP": {
@@ -2027,6 +2037,16 @@
             "Name": "{duration} {targetType} 吉兆強化",
             "Desc": "自身に付与されている吉兆状態のトークン1つあたりの全能力上昇量が8に上昇",
             "Tag": "吉兆強化"
+        },
+        "HymnBlessing": {
+            "Name": "{duration} {targetType} 聖歌の祝福",
+            "Desc": "スキル攻撃時の与ダメージが{powerPercentRange}増加し、攻撃時のCRT(クリティカル)ダメージが100%増加\nさらにターン開始時に付与されているデバフを古いものから優先して{DefineValue.SPECIAL_STATUS_HYMN_BLESSING_REMOVE_DEBUFF_COUNT}つ解除し、毎ターン最大DPの20%のDP回復",
+            "Tag": "聖歌の祝福"
+        },
+        "SantaDress": {
+            "Name": "{duration} {targetType} サンタドレス",
+            "Desc": "オーバードライブ発動時、消費するゲージ量の10%を軽減する\nオーバードライブ発動時 前衛のSPを{DefineValue.SPECIAL_STATUS_SANTA_DRESS_OVER_DRIVE_HEAL_SP}上昇(SP99まで上限突破可)\n味方全体に自身の攻撃によって与えたダメージの10%のDP回復\n{spanInfo}※DPブレイクされたときサンタドレス状態は解除される{endSpan}\n{spanInfo}※オーバードライブゲージ消費量軽減効果は部隊内でもっとも効果値が高い効果が優先される{endSpan}",
+            "Tag": "サンタドレス"
         }
     },
     "zh_CN": {
@@ -3033,6 +3053,20 @@
             "Name": "{duration} {targetType} 吉兆强化",
             "Desc": "自身被赋予的吉兆状态中，每1点信念的全能力提升量提升至8",
             "Tag": "吉兆强化"
+        },
+        "HymnBlessing": {
+            "Name": "{duration} {targetType} 聖歌の祝福",
+            "Desc": "スキル攻撃時の与ダメージが{powerPercentRange}増加し、攻撃時のCRT(クリティカル)ダメージが100%増加\nさらにターン開始時に付与されているデバフを古いものから優先して{DefineValue.SPECIAL_STATUS_HYMN_BLESSING_REMOVE_DEBUFF_COUNT}つ解除し、毎ターン最大DPの20%のDP回復",
+            "Tag": "聖歌の祝福",
+            "_placeholder": true,
+            "_fallback": "ja_JP"
+        },
+        "SantaDress": {
+            "Name": "{duration} {targetType} サンタドレス",
+            "Desc": "オーバードライブ発動時、消費するゲージ量の10%を軽減する\nオーバードライブ発動時 前衛のSPを{DefineValue.SPECIAL_STATUS_SANTA_DRESS_OVER_DRIVE_HEAL_SP}上昇(SP99まで上限突破可)\n味方全体に自身の攻撃によって与えたダメージの10%のDP回復\n{spanInfo}※DPブレイクされたときサンタドレス状態は解除される{endSpan}\n{spanInfo}※オーバードライブゲージ消費量軽減効果は部隊内でもっとも効果値が高い効果が優先される{endSpan}",
+            "Tag": "サンタドレス",
+            "_placeholder": true,
+            "_fallback": "ja_JP"
         }
     },
     "zh_TW": {
@@ -4034,6 +4068,16 @@
             "Name": "{duration} {targetType} 吉兆強化",
             "Desc": "自己被賦予的每個吉兆狀態的象徵的全能力上升量上升至8",
             "Tag": "吉兆強化"
+        },
+        "HymnBlessing": {
+            "Name": "{duration} {targetType} 聖歌的祝福",
+            "Desc": "技能攻擊時，賦予的傷害值增加{powerPercentRange}，攻擊時的暴擊傷害值增加100%\n且回合開始時解除{DefineValue.SPECIAL_STATUS_HYMN_BLESSING_REMOVE_DEBUFF_COUNT}個被賦予的減益（優先解除較舊的減益），每回合賦予最大DP的20%的DP回復",
+            "Tag": "聖歌的祝福"
+        },
+        "SantaDress": {
+            "Name": "{duration} {targetType} 聖誕禮服",
+            "Desc": "發動OVERDRIVE時，減輕消耗的量表量10%\n發動OVERDRIVE時，前衛的SP提升{DefineValue.SPECIAL_STATUS_SANTA_DRESS_OVER_DRIVE_HEAL_SP}（可突破上限至SP99）\n賦予我方全體自己的攻擊所造成傷害值的10%的DP回復\n{spanInfo}※DP被BREAK時聖誕禮服狀態會被解除{endSpan}\n{spanInfo}※OVERDRIVE量表消耗量減輕將會優先發動部隊內效果值最高的效果{endSpan}",
+            "Tag": "聖誕禮服"
         }
     },
     "ko_KR": {
@@ -5035,6 +5079,16 @@
             "Name": "{duration} {targetType} 길조 강화",
             "Desc": "자신에게 부여된 길조 상태의 토큰 1개당 모든 능력 증가량이 8로 증가",
             "Tag": "길조 강화"
+        },
+        "HymnBlessing": {
+            "Name": "{duration} {targetType} 성가의 축복",
+            "Desc": "스킬 공격 시의 부여 대미지가 {powerPercentRange} 증가하고 공격 시의 크리(크리티컬) 대미지가 100% 증가\n턴 시작 시 부여된 디버프 {DefineValue.SPECIAL_STATUS_HYMN_BLESSING_REMOVE_DEBUFF_COUNT}개 해제(오래된 디버프부터) 및 매턴 최대 DP의 20%의 DP 회복",
+            "Tag": "성가의 축복"
+        },
+        "SantaDress": {
+            "Name": "{duration} {targetType} 산타 드레스",
+            "Desc": "오버드라이브 발동 시 소비하는 게이지양의 10% 감소\n오버드라이브 발동 시 전방 SP {DefineValue.SPECIAL_STATUS_SANTA_DRESS_OVER_DRIVE_HEAL_SP} 증가(SP 99까지 상한 돌파 가능)\n아군 전체에 자신의 공격으로 가한 대미지의 10%만큼 DP 회복\n{spanInfo}※DP 브레이크 시 산타 드레스 상태 해제{endSpan}\n{spanInfo}※오버드라이브 게이지 소비량 감소 효과는 부대 내에서 가장 효과치가 큰 효과가 우선됨{endSpan}",
+            "Tag": "산타 드레스"
         }
     }
 }
